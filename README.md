@@ -1,1 +1,1 @@
-Dòng này do thành viên A viết.
+Nội dung do thành viên A chỉnh sửa
