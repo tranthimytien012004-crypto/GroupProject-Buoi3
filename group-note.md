@@ -1,3 +1,3 @@
 # Ghi chú nhóm (Group Note)
-- Tien: Đã thêm file shared-Tien.txt
+- Tien: Đã hoàn thành phần shared file
 - Tím: Hoàn thành phần chỉnh sửa chung.
